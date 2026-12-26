@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shuvo ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+  background:radial-gradient(circle at top,#43245e,#100c20 75%);
+  color:white;
+  font-family:Georgia,serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  overflow-x:hidden;
+  padding:20px;
+}
+
+.stars{
+  position:fixed;
+  inset:0;
+  background-image:radial-gradient(white 1px,transparent 1px);
+  background-size:50px 50px;
+  animation:stars 25s linear infinite;
+}
+
+@keyframes stars{
+  to{transform:translateY(50px)}
+}
+
+.card{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:430px;
+  padding:35px 23px;
+  border:1px solid #e8c879;
+  border-radius:25px;
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(12px);
+  box-shadow:0 0 45px #c58bff30;
+  animation:appear 1s ease;
+}
+
+@keyframes appear{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.page{display:none}
+.page.active{display:block}
+
+.crown{
+  font-size:48px;
+  margin:15px;
+  animation:float 2s infinite;
+}
+
+@keyframes float{
+  50%{transform:translateY(-12px)}
+}
+
+h1{
+  font-size:clamp(32px,9vw,43px);
+  background:linear-gradient(90deg,#fff1b5,#d9a441,#fff);
+  color:transparent;
+  background-clip:text;
+  -webkit-background-clip:text;
+  margin:15px 0;
+}
+
+.name{
+  font-size:38px;
+  font-style:italic;
+  color:#f6d98f;
+  margin:15px 0;
+}
+
+.line{
+  width:90px;
+  height:2px;
+  background:#e6c478;
+  margin:20px auto;
+}
+
+.cake{
+  font-size:75px;
+  margin:20px;
+  animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+  50%{transform:scale(1.1)}
+}
+
+p{
+  font-size:16px;
+  line-height:1.9;
+  color:#eee1f5;
+}
+
+button{
+  margin-top:25px;
+  padding:14px 25px;
+  border:1px solid #f6d98f;
+  border-radius:30px;
+  background:linear-gradient(90deg,#c79b4c,#f4dc9b);
+  color:#24152d;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.08);
+}
+
+.back{
+  background:transparent;
+  color:#f6d98f;
+  border:1px solid #f6d98f;
+}
+
+.footer{
+  margin-top:25px;
+  font-size:12px;
+  letter-spacing:2px;
+  color:#c5b1d2;
+}
+
+.heart{
+  font-size:35px;
+  margin:20px;
+  animation:heart 1.2s infinite;
+}
+
+@keyframes heart{
+  50%{transform:scale(1.25)}
+}
+
+.balloon{
+  position:fixed;
+  bottom:-100px;
+  font-size:35px;
+  z-index:1;
+  animation:rise 12s linear infinite;
+}
+
+@keyframes rise{
+  to{transform:translateY(-120vh) rotate(30deg)}
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="balloon" style="left:8%">🎈</div>
+<div class="balloon" style="left:85%;animation-delay:3s">🎈</div>
+<div class="balloon" style="left:50%;animation-delay:6s">🎈</div>
+
+<div class="card">
+
+  <!-- FIRST PAGE -->
+  <section id="page1" class="page active">
+
+    <div style="letter-spacing:4px;color:#e9ca82;font-size:11px">
+      A SPECIAL DAY • A SPECIAL PERSON
+    </div>
+
+    <div class="crown">👑</div>
+
+    <h1>Happy Birthday</h1>
+
+    <div class="name">Dear Shuvo</div>
+
+    <div class="line"></div>
+
+    <div class="cake">🎂</div>
+
+    <p>
+      Today is not just another day.<br>
+      It's the day a wonderful person came into this world.
+      <br><br>
+      May your life be filled with happiness,
+      success and beautiful memories.
+    </p>
+
+    <button onclick="showPage(2)">
+      🎁 Open Your Surprise
+    </button>
+
+    <div class="footer">MADE WITH ❤️ JUST FOR SHUVO</div>
+
+  </section>
+
+
+  <!-- SECOND PAGE -->
+  <section id="page2" class="page">
+
+    <div class="crown">✨</div>
+
+    <h1>It's Your Day!</h1>
+
+    <div class="name">Dear Shuvo ❤️</div>
+
+    <div class="line"></div>
+
+    <p>
+      Some people make the world a little brighter
+      just by being in it.
+      <br><br>
+      Today, I wish you endless happiness,
+      unforgettable memories,
+      success in everything you do
+      and countless reasons to smile.
+      <br><br>
+      May Allah bless you with a beautiful life.
+      May every dream bring you closer to success.
+    </p>
+
+    <div class="heart">❤️ 🎉 ❤️</div>
+
+    <h2 style="color:#f6d98f;margin:15px 0">
+      Happy Birthday Shuvo!
+    </h2>
+
+    <p>
+      Keep smiling. Keep shining.
+      Your best chapters are yet to come!
+    </p>
+
+    <button class="back" onclick="showPage(1)">
+      ← Back to Birthday Page
+    </button>
+
+    <div class="footer">WITH BEST WISHES ❤️</div>
+
+  </section>
+
+</div>
+
+<script>
+function showPage(number){
+
+  document.querySelectorAll(".page").forEach(page=>{
+    page.classList.remove("active");
+  });
+
+  document.getElementById("page"+number)
+    .classList.add("active");
+
+  if(number===2){
+    confetti();
+  }
+
+  window.scrollTo(0,0);
+}
+
+function confetti(){
+
+  for(let i=0;i<60;i++){
+
+    let item=document.createElement("span");
+
+    item.innerHTML=["🎉","✨","💛","🎊"][Math.floor(Math.random()*4)];
+
+    item.style.position="fixed";
+    item.style.left=Math.random()*100+"vw";
+    item.style.top="-30px";
+    item.style.fontSize="24px";
+    item.style.zIndex="10";
+    item.style.transition="transform 3s,opacity 3s";
+
+    document.body.appendChild(item);
+
+    setTimeout(()=>{
+      item.style.transform="translateY(110vh) rotate(720deg)";
+      item.style.opacity="0";
+    },50);
+
+    setTimeout(()=>item.remove(),3100);
+  }
+}
+</script>
+
+</body>
+</html>
